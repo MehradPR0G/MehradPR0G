@@ -14,6 +14,8 @@ Currently developing **Project Atlas**, an Enterprise Identity and Access Manage
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehrad-khodnia-448a17300/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MehradPR0G)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Humehrad)
+[![Karlancer](https://img.shields.io/badge/Karlancer-6C3CE9?style=for-the-badge)](https://www.karlancer.com/profile/1355747)
 
 </div>
 
@@ -51,7 +53,7 @@ An independently developed backend-focused platform currently under development.
 - Automated testing with pytest
 
 > The backend is nearing completion. The main application source code is private; public architectural documentation is available below.
-> 
+>
 > → [Project Atlas — Technical Documentation](https://github.com/MehradPR0G/project-atlas-overview)
 
 <br/>
@@ -116,7 +118,7 @@ Bachelor's Degree in Computer Science
 
 ### 🌐 Connect
 
-["LinkedIn"](https://www.linkedin.com/in/mehrad-khodnia-448a17300/) · ["GitHub"](https://github.com/MehradPR0G) · ["Radiran Home"](https://radiranhome.ir)
+[LinkedIn](https://www.linkedin.com/in/mehrad-khodnia-448a17300/) · [GitHub](https://github.com/MehradPR0G) · [Telegram](https://t.me/Humehrad) · [Karlancer](https://www.karlancer.com/profile/1355747)
 
 ---
 
