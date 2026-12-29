@@ -14,7 +14,6 @@ Currently developing **Project Atlas**, an Enterprise Identity and Access Manage
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehrad-khodnia-448a17300/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MehradPR0G)
-[![Radiran Home](https://img.shields.io/badge/Website-Radiran_Home-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://radiranhome.ir)
 
 </div>
 
