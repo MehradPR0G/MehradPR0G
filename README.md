@@ -1,35 +1,45 @@
-Mehrad Khodnia
+<div align="center">
 
-Python Backend Developer · IT Management · Software Engineering
+# Mehrad Khodnia
 
-Computer Science Student at the University of Bojnord.
+### Python Backend Developer · IT Management · Software Engineering
+
+**Computer Science Student at the University of Bojnord.**
 
 I work across backend development, web engineering, and IT operations, with a focus on building structured, maintainable, and reliable software systems.
 
-Currently developing Project Atlas, an Enterprise Identity and Access Management platform.
+Currently developing **Project Atlas**, an Enterprise Identity and Access Management platform.
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehrad-khodnia-448a17300/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MehradPR0G)
+[![Radiran Home](https://img.shields.io/badge/Website-Radiran_Home-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://radiranhome.ir)
+
+</div>
 
 ---
 
-Technical Stack
+### 🛠️ Technical Stack
 
-Area| Technologies
-Languages| Python, C++, C#
-Backend| FastAPI, REST APIs
-Database| PostgreSQL, SQLAlchemy
-Data Validation| Pydantic
-Migrations| Alembic
-Authentication| JWT
-Testing| pytest
-Development Tools| Git, GitHub
-Web Development| WordPress, HTML
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python, C++, C# |
+| **Backend** | FastAPI, REST APIs |
+| **Database** | PostgreSQL, SQLAlchemy |
+| **Data Validation** | Pydantic |
+| **Migrations** | Alembic |
+| **Authentication** | JWT |
+| **Testing** | pytest |
+| **Development Tools** | Git, GitHub |
+| **Web Development** | WordPress, HTML |
 
 ---
 
-Selected Projects
+### 🚀 Selected Projects
 
-Project Atlas
-
-Enterprise Identity and Access Management
+#### **Project Atlas**
+*Enterprise Identity and Access Management*
 
 An independently developed backend-focused platform currently under development.
 
@@ -41,65 +51,60 @@ An independently developed backend-focused platform currently under development.
 - Role-Based Access Control
 - Automated testing with pytest
 
-The backend is nearing completion. The main application source code is private; public architectural documentation is available below.
+> The backend is nearing completion. The main application source code is private; public architectural documentation is available below.
+> 
+> → [Project Atlas — Technical Documentation](https://github.com/MehradPR0G/project-atlas-overview)
 
-→ "Project Atlas — Technical Documentation" (https://github.com/MehradPR0G/project-atlas-overview)
+<br/>
 
-Radiran Home
-
-Corporate Website Development
+#### **Radiran Home**
+*Corporate Website Development*
 
 Independently developed a corporate website using WordPress, covering the project from initial setup to completion.
 
-→ "Visit Website" (https://radiranhome.ir)
+> → [Visit Website](https://radiranhome.ir)
 
 ---
 
-Professional Experience
+### 💼 Professional Experience
 
-IT Management — Radiran
+- **IT Management — Radiran**
+  - One year of IT management experience.
 
-- One year of IT management experience.
+- **IT Management — Revaniz**
+  - Three years of IT management experience within a content creation team.
 
-IT Management — Revaniz
-
-- Three years of IT management experience within a content creation team.
-
-Independent Backend Development
-
-- Currently developing Project Atlas.
+- **Independent Backend Development**
+  - Currently developing Project Atlas.
 
 ---
 
-Education
+### 🎓 Education
 
-University of Bojnord
-
-Bachelor's Degree in Computer Science
-2026 – 2030
-
----
-
-Certifications & Training
-
-Technical and Vocational Training Organization
-
-- Python Programming — 110 Hours
-
-Faradars
-
-- Python Programming
-- C++ Programming
-- C# Programming
-- HTML
-- WordPress
-- Unity
-- Game Development
-- Android Programming
+**University of Bojnord**  
+Bachelor's Degree in Computer Science  
+`2026 – 2030`
 
 ---
 
-Areas of Interest
+### 📜 Certifications & Training
+
+- **Technical and Vocational Training Organization**
+  - Python Programming — 110 Hours
+
+- **Faradars**
+  - Python Programming
+  - C++ Programming
+  - C# Programming
+  - HTML
+  - WordPress
+  - Unity
+  - Game Development
+  - Android Programming
+
+---
+
+### 🎯 Areas of Interest
 
 - Backend Architecture & System Design
 - Identity and Access Management
@@ -110,10 +115,14 @@ Areas of Interest
 
 ---
 
-Connect
+### 🌐 Connect
 
-"LinkedIn" (https://www.linkedin.com/in/mehrad-khodnia-448a17300/) · "GitHub" (https://github.com/MehradPR0G) · "Radiran Home" (https://radiranhome.ir)
+["LinkedIn"](https://www.linkedin.com/in/mehrad-khodnia-448a17300/) · ["GitHub"](https://github.com/MehradPR0G) · ["Radiran Home"](https://radiranhome.ir)
 
 ---
 
-Building software. Understanding systems. Improving engineering practices.
+<div align="center">
+
+*Building software. Understanding systems. Improving engineering practices.*
+
+</div>
